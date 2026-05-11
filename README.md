@@ -85,11 +85,9 @@ Initialization
 
 ```cpp
 void MEGA_UART_Init(MEGA_UART_ConfigType* cfg);
-void MEGA_UART_DeInit(uint8_t port);
 ```
 
 MEGA_UART_Init() configures and enables the selected UART peripheral.
-MEGA_UART_DeInit() disables and resets the UART instance.
 
 ---
 
