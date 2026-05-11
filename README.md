@@ -138,5 +138,5 @@ This project is released under the MIT License.
 
 ## Author
 
-Your Name / GitHub Username  
+Erfan Ganji / ErfanGanji87 
 Embedded Systems Developer
