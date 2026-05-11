@@ -157,5 +157,5 @@ See the LICENSE file for details.
 
 Author
 
-ErfanGanji / ErfanGanji87
+[Erfan Ganji](https://github.com/ErfanGanji87/ESP32Dashboard)
 Embedded Systems Developer
