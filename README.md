@@ -157,5 +157,5 @@ See the LICENSE file for details.
 
 Author
 
-[Erfan Ganji](https://github.com/ErfanGanji87/ESP32Dashboard)
+[Erfan Ganji](https://github.com/ErfanGanji87/AVR-Uart-Driver)
 Embedded Systems Developer
