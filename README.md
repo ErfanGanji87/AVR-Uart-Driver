@@ -155,5 +155,5 @@ See the LICENSE file for details.
 
 Author
 
-[Erfan Ganji](https://github.com/ErfanGanji87/AVR-Uart-Driver)
+[Erfan Ganji](https://github.com/ErfanGanji87)
 Embedded Systems Developer
